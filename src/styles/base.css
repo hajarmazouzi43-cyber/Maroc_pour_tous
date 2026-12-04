@@ -1,0 +1,35 @@
+/* ===== TOKENS & BASE — thème clair « Bleu Majorelle » ===== */
+:root{color-scheme:light;--blue:#3D4FF0;--blue2:#6C7CFF;--sky:#E8ECFF;--mint:#19D3C5;--sun:#FFB43A;--coral:#FF6B57;
+--green:var(--blue);--terra:var(--coral);--cyan:var(--mint);
+--bg:#F5F7FF;--fg:#12162E;--mut:#5B6283;--card:#fff;--line:rgba(18,22,46,.09);--fs:1;
+--sh:0 14px 34px -16px rgba(61,79,240,.35);font-size:calc(16px*var(--fs));
+padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);box-sizing:border-box}
+html[data-hc="1"]{--bg:#fff;--fg:#000;--line:#000;--mut:#222}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(80px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1rem/1.55 Inter,system-ui,-apple-system,'Segoe UI',sans-serif;overflow-x:hidden}
+h1,h2,h3,h4{margin:0;font-weight:800;letter-spacing:-.025em;line-height:1.1}
+p{margin:0}a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.wrap{max-width:1240px;margin:auto;padding:0 24px}
+.mut{color:var(--mut);font-size:.9rem}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.grad{background:linear-gradient(90deg,var(--blue),var(--mint),var(--sun),var(--blue));background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 7s linear infinite}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(circle at 1px 1px,rgba(61,79,240,.09) 1px,transparent 0) 0 0/26px 26px}
+.bg i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;animation:drift 18s ease-in-out infinite alternate}
+.bg i:nth-child(1){width:520px;height:520px;background:#C9D1FF;top:-160px;right:-80px}
+.bg i:nth-child(2){width:420px;height:420px;background:#BDF3EE;bottom:-120px;left:-100px;animation-delay:-6s}
+.bg i:nth-child(3){width:320px;height:320px;background:#FFE3B4;top:40%;left:45%;animation-delay:-11s;opacity:.35}
+@keyframes drift{to{transform:translate(70px,50px) scale(1.18)}}
+@keyframes flow{to{background-position:250% 0}}
+@keyframes up{from{opacity:0;transform:translateY(18px)}}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@keyframes pop{from{opacity:0;transform:scale(.92)}}
+@keyframes shine{to{transform:translateX(130%)}}
+@keyframes ring{to{transform:scale(2.2);opacity:0}}
+.view>*{animation:up .6s cubic-bezier(.2,.8,.2,1) both}
+.view>*:nth-child(2){animation-delay:.08s}.view>*:nth-child(3){animation-delay:.16s}.view>*:nth-child(4){animation-delay:.24s}.view>*:nth-child(5){animation-delay:.32s}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}html{scroll-behavior:auto}}
+
+html[lang=ar] body,html[lang=ar] button,html[lang=ar] input,html[lang=ar] select,html[lang=ar] textarea{font-family:Cairo,Inter,system-ui,sans-serif}
